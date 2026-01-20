@@ -8,4 +8,14 @@ use Illuminate\Database\Eloquent\Model;
 class Book extends Model
 {
     use HasFactory;
+
+    protected $primaryKey = 'id';
+    protected $tabel = 'books';
+
+    protected $fillable = [
+        'title',
+        'author',
+        'year',
+        'stock'
+    ];
 }
